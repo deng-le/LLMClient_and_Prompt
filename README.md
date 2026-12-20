@@ -1,4 +1,5 @@
-# LLM-Application-Development-Study
+# LLMClient_and_Prompt
+
 大模型应用开发学习
 **1.使用从第一次 API 调用，到OpenAPI封装出工程化的 LLMClient 客户端。2.把 Prompt 从"碰运气"变成可设计、可复用、可评测、可迭代的工程方法。**
 
